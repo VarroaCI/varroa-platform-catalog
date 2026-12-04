@@ -193,7 +193,7 @@ items:
   - type: plugin
     name: varroa-theme-plugin
     displayName: "Varroa Theme Plugin"
-    description: "simple-theme-plugin required for the Varroa-branded Jenkins CSS theme."
+    description: "simple-theme-plugin. The Varroa theme does not use it. A bundle that loads its own CSS can use it."
     path: plugins/theme.yaml
     version: bundle
     tags: [theme, simple-theme]
@@ -395,7 +395,7 @@ items:
   - type: jcasc
     name: varroa-theme
     displayName: "Varroa Branded Theme"
-    description: "Applies the Varroa visual identity to the Jenkins UI via simple-theme-plugin."
+    description: "Turns on the Varroa theme for the Jenkins UI. The Varroa plugin serves the theme, so no other plugin is necessary."
     path: jcasc/varroa-theme.yaml
-    version: "1.0.0"
+    version: "2.0.0"
     tags: [theme, branding]
