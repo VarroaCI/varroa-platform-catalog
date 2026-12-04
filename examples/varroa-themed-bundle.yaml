@@ -1,5 +1,5 @@
-# Assembles the Varroa branded theme: the simple-theme-plugin pin plus the
-# JCasC fragment that loads the Varroa CSS from the frontend.
+# Turns on the Varroa theme for the Jenkins UI. The Varroa plugin, which every
+# controller loads, serves the theme. The bundle needs no plugin item.
 #
 # 1. Register this catalog (see README.md), e.g. with a CatalogSource named
 #    "platform-catalog".
@@ -21,7 +21,5 @@ spec:
   description: "Applies the Varroa visual identity to a Jenkins controller."
   jcascMergeStrategy: errorOnConflict
   inputs:
-    - itemRef:
-        name: platform-catalog-plugins-theme
     - itemRef:
         name: platform-catalog-jcasc-varroa-theme
