@@ -1,5 +1,5 @@
 plugins:
   - artifactId: github-branch-source
-    version: "1986.v801e40614d00"
+    version: "1988.v87ea_66346560"
   - artifactId: git
     version: "5.11.0"
