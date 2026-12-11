@@ -1,13 +1,13 @@
 plugins:
   - artifactId: job-dsl
-    version: "3732.v9a_c49a_61a_313"
+    version: "3759.v91c1108cc4dd"
   - artifactId: docker-workflow
     version: "653.v2f2c08eff0ec"
   - artifactId: nodejs
     version: "1.6.6"
   - artifactId: jdk-tool
-    version: "83.v417146707a_3d"
+    version: "105.v6cc391d48d4c"
   - artifactId: maven-plugin
     version: "3.28"
   - artifactId: config-file-provider
-    version: "1013.v73c323e52b_1f"
+    version: "1015.v4567853b_8df9"
